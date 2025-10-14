@@ -16,6 +16,18 @@
 
   <base href="/david-charancon/" />
 
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://challenges.cloudflare.com https://cdn.emailjs.com;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    img-src 'self' data:;
+    frame-src https://challenges.cloudflare.com;
+  ">
+
+
+  <meta name="description" content="Portfolio de David Charançon, réalisateur, scéariste et monteur basé à Paris. Découvrez mes projets de films, ainsi que mon parcours professionnel." />
+
   <script type="module" crossorigin src="/david-charancon/assets/index-DuZeWC17.js"></script>
   <link rel="stylesheet" crossorigin href="/david-charancon/assets/index-CNUxcDDu.css">
 </head>
@@ -23,7 +35,6 @@
 <body>
 
   <div id="root"></div>
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 
 
