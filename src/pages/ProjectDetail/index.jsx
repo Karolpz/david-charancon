@@ -6,10 +6,10 @@ import ProjectData from '../../data/projects-data.json'
 const ProjectDetail = () => {
 
     const { id } = useParams();
-    const project = ProjectData.find(p => p.id === parseInt(id));
+    const project = ProjectData.find(p => p.id === parseInt(id))
 
     if (!project) {
-        return <p>Projet introuvable</p>;
+        return <p>Projet introuvable</p>
     }
 
     return (
@@ -19,7 +19,8 @@ const ProjectDetail = () => {
                 <h2 className="project-detail__content--title">{project.title}</h2>
                 <p className="project-detail__content--description">{project.description}</p>
                 <p className="project-detail__content--role"><strong>Rôle :</strong> {project.role}</p>
-                <p className="project-detail__content--date"><strong>Date :</strong> {project.date}</p>
+                <p className="project-detail__content--year"><strong>Année :</strong> {project.year}</p>
+                <p className='project-detail__content--duration'><strong>Durée :</strong> {project.duration}</p>
             </div>
         </section>
     )

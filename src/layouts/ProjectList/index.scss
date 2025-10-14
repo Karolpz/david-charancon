@@ -9,6 +9,9 @@
     @media(max-width: 1024px) {
         padding: $padding-section;
     }
+    @media(max-width: 768px) {
+        padding: $padding-section-sm;
+    }
 
     &__title {
         text-align: center;

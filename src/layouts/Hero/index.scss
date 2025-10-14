@@ -7,6 +7,13 @@
     color: $primary-color;
     margin-top: $margin-top-section-xl;
 
+    @media(max-width: 1024px) {
+        padding: $padding-section;
+    }
+    @media(max-width: 768px) {
+        padding: $padding-section-sm;
+    }
+
     &__portrait{
         width: 100%;
 
@@ -28,6 +35,11 @@
         flex-direction: column;
         justify-content: space-around;
         gap: 1.5rem;
+
+        @media(max-width:1024px) {
+            align-items: center;
+            text-align: center;
+        }
     }
 
     & .row {
@@ -36,12 +48,16 @@
 
         @media(max-width:1024px) {
             flex-direction: column;
-            align-items: center;;
+            align-items: center;
         }
     }
 
     & span {
         font-size: $size36;
         @include underline-title;
+    }
+
+    & a {
+            width: fit-content;
     }
 }
