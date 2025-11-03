@@ -3,6 +3,9 @@ import './App.css'
 import Router from './Router'
 import Header from './layouts/Header'
 import Footer from './layouts/Footer'
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+
 
 function App() {
 

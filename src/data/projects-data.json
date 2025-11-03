@@ -17,8 +17,8 @@
     "image": "./projects/the-promised-neverland.webp",
     "image_description": "Image du film the promised neverland",
     "description": "Court-métrage réalisé pour l’ENSAV. J’ai voulu traiter de la maltraitance infantile, en suggérant la violence plus qu’en ne la montrant, et matérialisant le réel par ces passages en noir & blanc, et le passage de transition, de rêve, en couleur, la protection tombant petit à petit. Mes inspirations visuelles pour celui-ci était plutot de l’ordre des films de l’est, avec notamment le film polonais “IDA” de Paweł Pawlikowski.",
-    "role": "Assistant réalisateur",
-    "year": 2024,
+    "role": "Réalisateur, scénariste, monteur",
+    "year": 2022,
     "duration": "7:27"
   },
   {
@@ -33,25 +33,14 @@
     "duration": "21:11"
   },
   {
-    "id": 5,
-    "url": "https://www.youtube.com/embed/U_EAEVx_oBw?si=U-2xmJTFbPz-2ZdH",
-    "title": "SOMETHING ABOUT US",
-    "image": "./projects/something-about-us.webp",
-    "image_description": "Image de la bande-annonce du film something about us",
-    "description": "Bande-annonce du court-métrage 'L'Échappée', un projet personnel où j'ai exploré des thèmes de liberté et de découverte. J'ai réalisé, écrit et monté ce film, en mettant l'accent sur une narration visuelle forte et une atmosphère immersive.",
-    "role": "Réalisateur, scénariste, monteur",
-    "year": 2023,
-    "duration": "10:04"
-  },
-  {
     "id": 6,
     "url": "https://www.youtube.com/embed/qwet_g80JKg?si=AN8tzmDYsDuy24Yp",
     "title": "PORTRAIT ANAELLE",
     "image": "./projects/portrait-anaelle.webp",
     "image_description": "Image de la bande-annonce du film portrait anaelle",
-    "description": "Bande-annonce du court-métrage 'L'Échappée', un projet personnel où j'ai exploré des thèmes de liberté et de découverte. J'ai réalisé, écrit et monté ce film, en mettant l'accent sur une narration visuelle forte et une atmosphère immersive.",
+    "description": "Documentaire pour l’ENSAV, dans lequel je devais faire le portrait d’une personne. Ayant vu et beaucoup aimé Adolescentes de Sébastien Lifshitz, j’ai décidé de suivre une adolescente, Anaelle, durant plusieurs mois et quelques sessions, en me posant la question : C’est quoi la vie d’une ado en période covid ? Sans savoir ce que j’allais trouver, et même si je manquais de temps pour approfondir le sujet, j’ai connu Anaelle et son entourage, ce qui m’a permis de la diriger plusieurs fois par la suite dans d’autres de mes courts-métrages.",
     "role": "Réalisateur, scénariste, monteur",
-    "year": 2023,
+    "year": 2021,
     "duration": "12:31"
   },
   {
@@ -60,9 +49,9 @@
     "title": "LONG NIGHT OF A LONELY MAN",
     "image": "./projects/long-night-of-lonely-man.webp",
     "image_description": "Image de la bande-annonce du film long night of a lonely man",
-    "description": "Bande-annonce du court-métrage 'L'Échappée', un projet personnel où j'ai exploré des thèmes de liberté et de découverte. J'ai réalisé, écrit et monté ce film, en mettant l'accent sur une narration visuelle forte et une atmosphère immersive.",
+    "description": "48h tourné peu après le 1er confinement de 2020, dans une salle de cinéma libre car non-réouverte. ",
     "role": "Réalisateur, scénariste, monteur",
-    "year": 2023,
+    "year": 2020,
     "duration": "6:29"
   },
   {
@@ -71,10 +60,31 @@
     "title": "IL ETAIT UNE FOIS A PEROLS",
     "image": "./projects/il-etait-une-fois-a-perols.webp",
     "image_description": "Image de la bande-annonce du film Il était une fois à Pérols",
-    "description": "Bande-annonce du court-métrage 'L'Échappée', un projet personnel où j'ai exploré des thèmes de liberté et de découverte. J'ai réalisé, écrit et monté ce film, en mettant l'accent sur une narration visuelle forte et une atmosphère immersive.",
+    "description": "Film de fin de Master 1 à l’ENSAV. J’ai voulu explorer des thématiques personnelles, comme celle de l’enfance qui s’éloigne, celle du rapport aux souvenirs, en dirigeant 2 amis, Nina, comédienne professionnelle, et Elon, non-professionnel, mais qui se connaissaient tous les 2 dans la vie. J’ai ainsi pu tirer le meilleur d’eux, en mélangeant le réel au fictif, afin de venir servir une histoire et un propos. Le tournage, un peu homemade en équipe très réduite, était fait en sorte de pouvoir s’adapter à toutes les situations, pour avoir ce rendu aussi proche de mes personnages que de mes acteurs.",
     "role": "Réalisateur, scénariste, monteur",
-    "year": 2023,
+    "year": 2022,
     "duration": "45:49"
+  },
+  {
+    "id": 9,
+    "carroussel": "",
+    "title": "Fantômes d'automne",
+    "image": "",
+    "image_description": "Image de la bande-annonce du film fantômes d'automne",
+    "description": "De base mon film de fin d’études, j’ai écrit plusieurs versions - et les aie gardées de côtés pour une version plus longue - dont les thématiques, celle de l’absence, du passage de l’enfance/adolescence/adulte, était marqué par la disparition de Julia, une ado sans histoire, dans un village gardois (typique de celui dans lequel j’ai grandi) et la répercussion de son absence sur son meilleur ami, Paul, et sa grande soeur, Kassandra, au travers des âges (au moment de la disparition, quelques mois plus tard, & quelques années plus tard), tout en y incorporant une dimension familiale et sociétale, malheureusement trop ambitieuse dans le cadre d’un court-métrage. J’ai donc décidé d’épurer, pour me concentrer sur un récit peut-être moins personnel, mais mieux construit, avec son univers propre, à la frontière d’un Life is Strange, Twin Peaks, ou encore Aftersun. J'espère encore aujourd’hui pouvoir concrétiser ma vision en une mini-série se tenant lieu au milieu des années 2000, et y mettre l’ambition formelle & narrative que j’ai toujours eu en tête.",
+    "role": "Réalisateur, scénariste, monteur",
+    "year": 2025,
+    "duration": "39:54"
+  },
+  {
+    "id": 10,
+    "carroussel": "",
+    "title": "Echo",
+    "image": "",
+    "image_description": "Image de la bande-annonce du film Echo",
+    "description": "Commande faite par un groupe d’acteur, dont le thème sous-jacent est “le jugement”, j’ai décidé d’y appliquer une vision originale, à savoir tourner dans une caravane, en DV des années 90, afin d’avoir une esthétique réaliste et un peu crasse, permettant d’accentuer les thématiques développées par les acteurs. Ne l’ayant pas écrit, j’en ai aussi profité pour pas mal pouvoir les diriger, tout en me détachant du texte.",
+    "role": "Réalisateur, monteur",
+    "year": 2025,
+    "duration": "En cours de montage"
   }
-
 ]
